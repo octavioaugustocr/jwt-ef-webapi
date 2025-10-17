@@ -1,0 +1,6 @@
+@jwt_ef_webapi_HostAddress = http://localhost:5138
+
+GET {{jwt_ef_webapi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
